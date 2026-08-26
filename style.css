@@ -1,0 +1,35 @@
+body {
+    overflow: hidden;
+    font-family: monospace;
+}
+h1 {
+    display: flex;
+    align-items: center;  
+}
+h1 a {
+    color: inherit;
+    font-size: 3rem;
+    padding: 0.5rem 1rem;
+    margin-left: 1.5rem;
+    text-decoration: none; 
+}
+.gh img{
+    display: block;
+    width: 40px;
+    height: 40px;
+    transition: transform .3s ease-in-out;
+}
+
+.gh img:hover {
+    transform: scale(1.2);
+}
+ul {
+    display: block;
+    font-size: 1.5rem;
+    margin-left: 1.5rem;
+    margin-top: -1rem;
+}
+ul li a {
+    color: blue;
+    text-decoration: none;
+}
